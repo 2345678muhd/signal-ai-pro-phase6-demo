@@ -1,0 +1,12 @@
+{
+ "filled_trades": 108,
+ "missed_entries": 62,
+ "win_rate_pct": 37.0,
+ "tp1_rate_pct": 37.0,
+ "tp2_rate_pct": 13.0,
+ "tp3_rate_pct": 13.0,
+ "stop_loss_rate_pct": 63.0,
+ "net_R": -25.99,
+ "avg_R": -0.241,
+ "max_drawdown_R": 32.33
+}
