@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+phase6/data/
+phase6/demo/.env.test-login
+phase6/demo/server.log
+phase6/demo/server.pid
